@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* ItJetApp.net Dark Theme - Advanced Styling */
+    --background: 222 47% 3%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 50% 4%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 50% 4%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Primary: Vibrant Purple #bd3fde enhanced */
+    --primary: 288 73% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 288 73% 65%;
+    --primary-dark: 288 73% 45%;
+
+    /* Secondary: Enhanced Dark Blue/Black */
+    --secondary: 222 50% 8%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 222 47% 6%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 288 73% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 222 47% 8%;
+    --input: 222 47% 8%;
+    --ring: 288 73% 55%;
+
+    /* Advanced Dark Theme Design Tokens */
+    --surface: 222 47% 4%;
+    --surface-elevated: 222 47% 6%;
+    --surface-hover: 222 47% 8%;
+    
+    --gradient-primary: linear-gradient(135deg, hsl(288 73% 55%), hsl(288 73% 65%));
+    --gradient-secondary: linear-gradient(135deg, hsl(222 50% 8%), hsl(222 47% 12%));
+    --gradient-surface: linear-gradient(180deg, hsl(222 47% 4%), hsl(222 47% 6%));
+    --gradient-accent: linear-gradient(135deg, hsl(288 73% 55%), hsl(260 100% 60%));
+    --gradient-cyber: linear-gradient(135deg, hsl(180 100% 25%), hsl(288 73% 55%));
+    --gradient-neon: linear-gradient(135deg, hsl(120 100% 40%), hsl(288 73% 55%));
+    
+    --shadow-elegant: 0 10px 30px -10px hsl(288 73% 55% / 0.4);
+    --shadow-glow: 0 0 40px hsl(288 73% 65% / 0.5);
+    --shadow-card: 0 8px 32px -8px hsl(222 47% 3% / 0.6);
+    --shadow-neon: 0 0 20px hsl(288 73% 55% / 0.6);
+    --shadow-cyber: 0 4px 20px hsl(180 100% 25% / 0.3);
+    
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --transition-elastic: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --blur-glass: blur(8px);
+    --blur-backdrop: blur(12px);
+
+    --radius: 0.75rem;
+
+    /* Sidebar dark theme tokens */
+    --sidebar-background: 222 50% 3%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 288 73% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 47% 6%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 222 47% 8%;
+    --sidebar-ring: 288 73% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
